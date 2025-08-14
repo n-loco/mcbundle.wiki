@@ -1,6 +1,7 @@
 <h1 align="center"><img src="https://raw.githubusercontent.com/n-loco/mcbundle/b30ea8c76c45b40e083d4dca57071f96e9e40f28/logo/color/logo_horizontal.svg" alt="mcbundle" height="220"></h1>
 
-Welcome to the mcbundle wiki! (aka. mcbundle documentation)
+**Welcome to the mcbundle wiki! (aka. mcbundle documentation)**
+
 -----------------------------------------------------------
 
 > [!WARNING]  
