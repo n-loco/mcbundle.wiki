@@ -1,1 +1,1 @@
-Literally ALL the links are broken yet 😭
+[Home](https://github.com/n-loco/mcbundle/wiki) | [Command-line reference](https://github.com/n-loco/mcbundle/wiki/CMDRef)
