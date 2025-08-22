@@ -1,1 +1,1 @@
-[Home](https://github.com/n-loco/mcbundle/wiki) | [Command-line reference](https://github.com/n-loco/mcbundle/wiki/Command%E2%80%90line-reference)
+[Home](./Home) | [Command-line reference](./Command%E2%80%90line-reference)
