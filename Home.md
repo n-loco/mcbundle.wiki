@@ -19,7 +19,7 @@ designed to streamline development with a modern, web-inspired workflow.
 - [Getting started](./GettingStarted) — A beginner-friendly introduction to mcbundle.
 
 ### 🛠 References
-- [Command-line reference](./CMDRef) — All CLI commands and options.
+- [Command-line reference](./Command%E2%80%90line-reference) — All CLI commands and options.
 - [`recipe.json` reference](./RecipeRef) — Detailed explanation of the recipe file.
 - [Project structure reference](./ProjectStructureRef) — How mcbundle organizes files and folders.
 
